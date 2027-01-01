@@ -1,0 +1,11 @@
+# The control action required for a quantum echo
+
+How much control is needed to cancel every unknown interaction across an array? For dense unknown commuting k-body spin drift polynomial in time through degree d, the minimum total control action for exact ancilla-free refocusing is Θ_k((d+1)n^(1+floor(k/2))) even allowing entangling controls charged by support.
+
+- For the motivation and principal finding, start at README.md.
+- Use science/result.md for the control model and resource count.
+- Use science/action.md for moment orthogonality and a matching sign schedule.
+- Read references/README.md for the boundary with prior work and learning/README.md for the source bridge and dependencies.
+- Reproduce the finite cases with python3 verification/check.py. See verification/README.md for scope.
+
+Support-weighted generator action counts simultaneous controls separately. No protected register is available. Ideal impulses are allowed and the upper bound does not constrain minimum pulse spacing.
